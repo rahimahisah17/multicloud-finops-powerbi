@@ -226,7 +226,7 @@ Or open the **[live report](https://app.powerbi.com/view?r=eyJrIjoiOGQ2ZWY5MzItO
 ## Author
 
 **Rahimah Sulayman**, Cloud / DevOps / FinOps Engineer
-GitHub: [@rahimahisah17](https://github.com/rahimahisah17) · dev.to: [@rahimah_dev](https://dev.to/rahimah_dev)
+GitHub: [@rahimahisah17](https://github.com/rahimahisah17) · dev.to: [@rahimah_dev](https://dev.to/rahimah_dev/building-a-multi-cloud-finops-dashboard-in-power-bi-with-focus-10-83g)
 
 ---
 
