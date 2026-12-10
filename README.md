@@ -9,16 +9,16 @@ A multi-cloud FinOps dashboard built in Power BI on the **FinOps Open Cost and U
 ## Report pages
 
 ### Overview
-![Overview](images/overview.png)
+![Overview](overview.png)
 
 ### Showback: who is spending?
-![Showback](images/showback.png)
+![Showback](showback.png)
 
 ### Cost drivers: where is the money going?
-![Cost Drivers](images/cost-drivers.png)
+![Cost Drivers](cost-drivers.png)
 
 ### Data QA: can we trust the numbers?
-![Data QA](images/data-qa.png)
+![Data QA](data-qa.png)
 
 ---
 
